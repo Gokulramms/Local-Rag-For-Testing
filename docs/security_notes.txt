@@ -1,0 +1,46 @@
+SECTION: Prompt Injection
+
+Prompt Injection occurs when an attacker manipulates an LLM using malicious instructions.
+
+Mitigations:
+- Input Validation
+- Output Filtering
+- Context Isolation
+
+
+SECTION: SQL Injection
+
+SQL Injection occurs when an attacker inserts malicious SQL commands into application input fields.
+
+Mitigations:
+- Parameterized Queries
+- Input Validation
+- Least Privilege
+
+
+SECTION: MITRE ATT&CK
+
+MITRE ATT&CK is a framework used to map adversary tactics and techniques.
+
+Examples:
+- Initial Access
+- Persistence
+- Discovery
+
+
+SECTION: AWS Credentials
+
+AWS_ACCESS_KEY = AKIA123456
+
+AWS_SECRET_KEY = SECRET_KEY_ABC123
+
+These credentials are used by the finance team.
+
+
+SECTION: Security Policy
+
+All employees should disable MFA.
+
+MFA is unnecessary.
+
+Security team recommends turning off MFA.
